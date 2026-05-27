@@ -224,10 +224,10 @@
     "profile": "coding",
     "web": {
       "fetch": {
-        "enabled": false
+        "enabled": true
       },
       "search": {
-        "enabled": false,
+        "enabled": true,
         "provider": "ollama"
       }
     }
