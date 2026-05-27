@@ -1,9 +1,0 @@
-{
-  "version": 1,
-  "socket": {
-    "path": "/Users/zhou-xianglan/.openclaw/exec-approvals.sock",
-    "token": "OiKFVl4w5YlqQk8ElGektI1ZkgjMZoPl"
-  },
-  "defaults": {},
-  "agents": {}
-}

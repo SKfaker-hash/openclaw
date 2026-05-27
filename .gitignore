@@ -1,0 +1,21 @@
+# Sensitive files - never commit
+auth-profiles.json
+auth.json
+auth-state.json
+exec-approvals.json
+*token*
+*secret*
+*credential*
+*.log
+logs/
+devices/
+update-check.json
+
+# SQLite files (may contain sensitive data)
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# OS files
+.DS_Store
+Thumbs.db
